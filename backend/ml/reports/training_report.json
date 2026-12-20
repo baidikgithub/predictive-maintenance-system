@@ -1,0 +1,214 @@
+{
+  "best_model": "random_forest",
+  "trained_at": "2026-12-20T05:14:17.294514+00:00",
+  "n_rows": 78510,
+  "n_machines": 40,
+  "candidates": {
+    "random_forest": {
+      "n_samples": 19638,
+      "accuracy": 0.9494,
+      "macro_f1": 0.7841,
+      "weighted_f1": 0.9558,
+      "binary_failure": {
+        "roc_auc": 0.9586,
+        "precision": 0.5547,
+        "recall": 0.8571,
+        "f1": 0.6735
+      },
+      "per_class": {
+        "bearing_failure": {
+          "precision": 0.9172932330827067,
+          "recall": 0.9457364341085271,
+          "f1-score": 0.9312977099236641,
+          "support": 129.0
+        },
+        "electrical_failure": {
+          "precision": 0.37848101265822787,
+          "recall": 0.8542857142857143,
+          "f1-score": 0.5245614035087719,
+          "support": 350.0
+        },
+        "none": {
+          "precision": 0.987808988764045,
+          "recall": 0.9589332460732984,
+          "f1-score": 0.973156962585787,
+          "support": 18336.0
+        },
+        "overheating": {
+          "precision": 0.5225225225225225,
+          "recall": 0.7774798927613941,
+          "f1-score": 0.625,
+          "support": 373.0
+        },
+        "pressure_failure": {
+          "precision": 0.975,
+          "recall": 0.78,
+          "f1-score": 0.8666666666666667,
+          "support": 450.0
+        },
+        "accuracy": 0.9494347693247784,
+        "macro avg": {
+          "precision": 0.7562211514055004,
+          "recall": 0.8632870574457868,
+          "f1-score": 0.784136548536978,
+          "support": 19638.0
+        },
+        "weighted avg": {
+          "precision": 0.9673549088693595,
+          "recall": 0.9494347693247784,
+          "f1-score": 0.9558338406039928,
+          "support": 19638.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "bearing_failure",
+          "electrical_failure",
+          "none",
+          "overheating",
+          "pressure_failure"
+        ],
+        "matrix": [
+          [
+            122,
+            0,
+            7,
+            0,
+            0
+          ],
+          [
+            0,
+            299,
+            47,
+            4,
+            0
+          ],
+          [
+            10,
+            485,
+            17583,
+            249,
+            9
+          ],
+          [
+            0,
+            2,
+            81,
+            290,
+            0
+          ],
+          [
+            1,
+            4,
+            82,
+            12,
+            351
+          ]
+        ]
+      }
+    },
+    "hist_gradient_boosting": {
+      "n_samples": 19638,
+      "accuracy": 0.892,
+      "macro_f1": 0.6992,
+      "weighted_f1": 0.9175,
+      "binary_failure": {
+        "roc_auc": 0.9472,
+        "precision": 0.3629,
+        "recall": 0.881,
+        "f1": 0.514
+      },
+      "per_class": {
+        "bearing_failure": {
+          "precision": 0.8848920863309353,
+          "recall": 0.9534883720930233,
+          "f1-score": 0.917910447761194,
+          "support": 129.0
+        },
+        "electrical_failure": {
+          "precision": 0.2224622030237581,
+          "recall": 0.8828571428571429,
+          "f1-score": 0.3553766532489937,
+          "support": 350.0
+        },
+        "none": {
+          "precision": 0.9903921687111004,
+          "recall": 0.893869982547993,
+          "f1-score": 0.9396588791744303,
+          "support": 18336.0
+        },
+        "overheating": {
+          "precision": 0.27861579414374443,
+          "recall": 0.8418230563002681,
+          "f1-score": 0.4186666666666667,
+          "support": 373.0
+        },
+        "pressure_failure": {
+          "precision": 0.880184331797235,
+          "recall": 0.8488888888888889,
+          "f1-score": 0.8642533936651584,
+          "support": 450.0
+        },
+        "accuracy": 0.892046033200937,
+        "macro avg": {
+          "precision": 0.6513093168013546,
+          "recall": 0.8841854885374634,
+          "f1-score": 0.6991732081032886,
+          "support": 19638.0
+        },
+        "weighted avg": {
+          "precision": 0.9599679344233687,
+          "recall": 0.892046033200937,
+          "f1-score": 0.917479080291103,
+          "support": 19638.0
+        }
+      },
+      "confusion_matrix": {
+        "labels": [
+          "bearing_failure",
+          "electrical_failure",
+          "none",
+          "overheating",
+          "pressure_failure"
+        ],
+        "matrix": [
+          [
+            123,
+            0,
+            6,
+            0,
+            0
+          ],
+          [
+            0,
+            309,
+            41,
+            0,
+            0
+          ],
+          [
+            15,
+            1077,
+            16390,
+            802,
+            52
+          ],
+          [
+            0,
+            2,
+            57,
+            314,
+            0
+          ],
+          [
+            1,
+            1,
+            55,
+            11,
+            382
+          ]
+        ]
+      }
+    }
+  }
+}
