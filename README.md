@@ -131,7 +131,7 @@ Every chart has a **Table** toggle that shows the same numbers as text. Statuses
 ## Tests
 
 ```bash
-cd backend && source .venv/bin/activate && pytest
+cd backend && source .venv/bin/activate && pip install -r requirements-dev.txt && pytest
 ```
 There are 13 tests covering feature engineering, model inference, machine CRUD, reading ingestion with auto-prediction, alert deduplication and resolution, ad-hoc predictions and the dashboard summary. They use an in-memory database and a small model trained on the fly.
 

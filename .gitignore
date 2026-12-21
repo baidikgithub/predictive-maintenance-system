@@ -9,6 +9,7 @@ venv/
 
 # ML
 backend/ml/artifacts/*
+!backend/ml/artifacts/model.joblib
 backend/ml/data/raw/*
 backend/ml/data/processed/*
 !**/.gitkeep
