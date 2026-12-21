@@ -9,6 +9,8 @@ venv/
 
 # ML
 backend/ml/artifacts/*
+backend/ml/data/raw/*
+backend/ml/data/processed/*
 !**/.gitkeep
 
 # Node
