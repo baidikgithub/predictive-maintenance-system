@@ -56,7 +56,7 @@ export default function MachineForm({ types, initial, onSubmit, onCancel, submit
         </div>
       </div>
       {error && (
-        <div style={{ marginTop: 12 }}>
+        <div style={{ marginTop: 6 }}>
           <ErrorMessage error={error} />
         </div>
       )}

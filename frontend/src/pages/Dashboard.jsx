@@ -84,7 +84,7 @@ export default function Dashboard() {
           <HealthDistributionChart counts={s.status_counts} />
           {failureEntries.length > 0 && (
             <>
-              <h3 style={{ margin: '22px 0 8px' }}>Predicted failure types</h3>
+              <h3 style={{ margin: '8px 0 4px' }}>Predicted failure types</h3>
               <table className="table">
                 <tbody>
                   {failureEntries.map(([type, n]) => (

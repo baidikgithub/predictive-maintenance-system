@@ -30,11 +30,6 @@ export default function Sidebar() {
           </NavLink>
         ))}
       </nav>
-      <div className="sidebar-footer">
-        <a href="/docs" target="_blank" rel="noreferrer" style={{ color: 'inherit' }}>
-          API docs ↗
-        </a>
-      </div>
     </aside>
   )
 }

@@ -26,7 +26,7 @@ export default function RiskTrendChart({ data, height = 260 }) {
 
   return (
     <>
-      <div className="chart-legend" style={{ marginBottom: 8 }}>
+      <div className="chart-legend" style={{ marginBottom: 4 }}>
         {SERIES.map((s) => (
           <span key={s.key}>
             <i style={{ background: c[s.color] }} />

@@ -78,7 +78,7 @@ export default function PredictionForm({ machines, types, onSubmit, submitting }
         </div>
       </div>
 
-      <div className="form-grid" style={{ marginBottom: 14 }}>
+      <div className="form-grid" style={{ marginBottom: 8 }}>
         {mode === 'type' ? (
           <div className="field">
             <label htmlFor="pf-type">Machine type</label>
@@ -141,7 +141,7 @@ export default function PredictionForm({ machines, types, onSubmit, submitting }
       </div>
 
       {error && (
-        <div style={{ marginTop: 12 }}>
+        <div style={{ marginTop: 6 }}>
           <ErrorMessage error={error} />
         </div>
       )}

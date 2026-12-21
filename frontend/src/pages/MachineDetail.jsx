@@ -116,7 +116,7 @@ export default function MachineDetail() {
 
   return (
     <>
-      <p style={{ margin: '0 0 8px' }}>
+      <p style={{ margin: '0 0 6px' }}>
         <Link to="/machines" className="small">
           ← All machines
         </Link>
@@ -165,7 +165,7 @@ export default function MachineDetail() {
           {latest ? (
             <>
               <FailureProbabilityGauge probability={latest.failure_probability} riskLevel={latest.risk_level} />
-              <dl className="kv" style={{ marginTop: 16 }}>
+              <dl className="kv" style={{ marginTop: 8 }}>
                 <dt>Predicted failure</dt>
                 <dd>
                   <strong>{FAILURE_LABELS[latest.predicted_failure_type]}</strong>
@@ -189,7 +189,7 @@ export default function MachineDetail() {
                 <strong>Recommendation: </strong>
                 {latest.recommendation}
               </div>
-              <h3 style={{ margin: '18px 0 10px' }}>Probability by outcome</h3>
+              <h3 style={{ margin: '8px 0 4px' }}>Probability by outcome</h3>
               <ClassProbabilities probabilities={latest.class_probabilities} />
             </>
           ) : (

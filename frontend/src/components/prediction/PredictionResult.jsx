@@ -13,7 +13,7 @@ export default function PredictionResult({ result }) {
   return (
     <div>
       <FailureProbabilityGauge probability={result.failure_probability} riskLevel={result.risk_level} />
-      <dl className="kv" style={{ marginTop: 18 }}>
+      <dl className="kv" style={{ marginTop: 8 }}>
         <dt>Predicted failure</dt>
         <dd>
           <strong>{FAILURE_LABELS[result.predicted_failure_type]}</strong>
@@ -25,7 +25,7 @@ export default function PredictionResult({ result }) {
         <strong>Recommendation: </strong>
         {result.recommendation}
       </div>
-      <h3 style={{ margin: '20px 0 10px' }}>Probability by outcome</h3>
+      <h3 style={{ margin: '8px 0 4px' }}>Probability by outcome</h3>
       <ClassProbabilities probabilities={result.class_probabilities} />
     </div>
   )
