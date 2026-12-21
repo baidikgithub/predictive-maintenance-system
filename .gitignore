@@ -8,8 +8,6 @@ venv/
 .pytest_cache/
 
 # ML
-backend/ml/data/raw/*
-backend/ml/data/processed/*
 backend/ml/artifacts/*
 !**/.gitkeep
 
