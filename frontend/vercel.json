@@ -1,6 +1,6 @@
 {
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://<backend-project>.vercel.app/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://pdm-dashboard-wheat.vercel.app/api/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
