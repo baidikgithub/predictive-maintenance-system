@@ -6,7 +6,6 @@ import Loader from '../components/common/Loader'
 import PredictionForm from '../components/prediction/PredictionForm'
 import PredictionResult from '../components/prediction/PredictionResult'
 import useFetch from '../hooks/useFetch'
-import { formatDateTime, formatPercent } from '../utils/formatters'
 
 export default function Predict() {
   const types = useFetch(getMachineTypes, [])
@@ -50,7 +49,7 @@ export default function Predict() {
         </div>
       )}
 
-      <div className="grid grid-1-1 mb">
+      <div className="grid grid-1-1">
         <div className="card">
           <div className="card-header">
             <h2>Sensor values</h2>
@@ -69,33 +68,6 @@ export default function Predict() {
           {error ? <ErrorMessage error={error} /> : <PredictionResult result={result} />}
         </div>
       </div>
-
-      {m?.loaded && (
-        <div className="card">
-          <div className="card-header">
-            <div>
-              <h2>About the model</h2>
-              <p>Scores measured on machines held out from training</p>
-            </div>
-          </div>
-          <dl className="kv">
-            <dt>Algorithm</dt>
-            <dd>{m.model_name.replace(/_/g, ' ')}</dd>
-            <dt>Trained</dt>
-            <dd>{formatDateTime(m.trained_at)}</dd>
-            <dt>Failure detection ROC-AUC</dt>
-            <dd className="num">{m.metrics?.binary_failure?.roc_auc ?? '—'}</dd>
-            <dt>Recall (failures caught)</dt>
-            <dd className="num">{formatPercent(m.metrics?.binary_failure?.recall, 1)}</dd>
-            <dt>Precision (alerts that were real)</dt>
-            <dd className="num">{formatPercent(m.metrics?.binary_failure?.precision, 1)}</dd>
-            <dt>Macro F1 (failure type)</dt>
-            <dd className="num">{m.metrics?.macro_f1 ?? '—'}</dd>
-            <dt>Features</dt>
-            <dd>{m.feature_columns?.length} (sensor values, rolling mean/std, rate of change, machine type)</dd>
-          </dl>
-        </div>
-      )}
     </>
   )
 }
